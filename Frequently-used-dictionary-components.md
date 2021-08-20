@@ -169,3 +169,45 @@ Right hand:
 }
 ```
 </details>
+
+### Fingerspelling (Greek)
+
+<details>
+
+```
+"A"    : "α",
+"PW"   : "β",
+"KR"   : "χ",
+"TK"   : "δ",
+"E"    : "ε",
+"H"    : "η",
+"TKPW" : "γ",
+"EU"   : "ι",
+"K"    : "κ",
+"HR"   : "λ",
+"PH"   : "μ",
+"TPH"  : "ν",
+"W"    : "ω",
+"O"    : "ο",
+"TP"   : "φ",
+"P"    : "π",
+"KWR"  : "ψ",
+"R"    : "ρ",
+"S"    : "σ",
+"T"    : "τ",
+"KW"   : "θ",
+"U"    : "υ",
+"KP"   : "ξ",
+"STKPW": "ζ",
+```
+</details>
+
+(for convenience -- character names:)
+```
+"alpha", "beta", "chi", "delta", "epsilon", "eta", "gamma", "iota", "kappa", "lambda", "mu", "nu", "omega", "omicron", "phi", "pi", "psi", "rho", "sigma", "tau", "theta", "upsilon", "xi", "zeta", 
+```
+
+
+### Character styles (blackboard bold, superscript, etc.)
+
+Plover_fancytext has a map. https://github.com/psethwick/plover_fancytext/blob/master/plover_fancytext/character_helpers.py
