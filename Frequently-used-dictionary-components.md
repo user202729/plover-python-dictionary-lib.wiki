@@ -131,6 +131,10 @@
 "KWR"  : "y",
 "STKPW": "z",
 
+"SH"   : "SH",
+"KH"   : "CH",
+"TH"   : "TH",
+
 # Magnum
 "AOEU"    : "i",
 "SKWRAEU" : "j",
