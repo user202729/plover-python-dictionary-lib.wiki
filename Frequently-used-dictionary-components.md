@@ -229,3 +229,5 @@ Right hand:
 ### Character styles (blackboard bold, superscript, etc.)
 
 Plover_fancytext has a map. https://github.com/psethwick/plover_fancytext/blob/master/plover_fancytext/character_helpers.py
+
+See also https://github.com/psethwick/plover_fancytext/issues/25
