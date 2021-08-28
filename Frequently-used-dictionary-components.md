@@ -131,9 +131,10 @@
 "KWR"  : "y",
 "STKPW": "z",
 
-"SH"   : "SH",
-"KH"   : "CH",
-"TH"   : "TH",
+# compound
+"SH"   : "sh",
+"KH"   : "ch",
+"TH"   : "th",
 
 # Magnum
 "AOEU"    : "i",
@@ -149,27 +150,40 @@ Right hand:
 
 ```python
 {
-'-B'   : 'b',
-'-D'   : 'd',
-'-F'   : 'f',
-'-G'   : 'g',
-'-PBLG': 'j',
-'-BG'  : 'k',
-'-L'   : 'l',
-'-PL'  : 'm',
-'-PB'  : 'n',
-'-P'   : 'p',
-'-R'   : 'r',
-'-S'   : 's',
-'-T'   : 't',
-'-BGS' : 'x',
-'-Z'   : 'z',
+"-B"   : "b",
+"-D"   : "d",
+"-F"   : "f",
+"-G"   : "g",
+"-PBLG": "j",
+"-BG"  : "k",
+"-L"   : "l",
+"-PL"  : "m",
+"-PB"  : "n",
+"-P"   : "p",
+"-R"   : "r",
+"-S"   : "s",
+"-T"   : "t",
+"-BGS" : "x",
+"-Z"   : "z",
+
+# compound
+
+"-RB"    : "sh"   ,
+"-FP"    : "ch"   ,
+"*T"     : "th"   ,
+"-PBG"   : "ng"   ,
+"-GS"    : "tion" ,
+"-BGS"   : "ction", 
+"-FRP"   : "mp"   ,
+"*PL"    : "mp"   ,
+"-FRPB"  : "rch"  ,
+"-FRPBLG": "nch"  ,
 
 # other theories
 
-'-FB'  : 'v',
-'-FRL' : 'y',
-'*FD'  : 'h',
+"-FB"  : "v",
+"-FRL" : "y",
+"*FD"  : "h",
 }
 ```
 </details>
